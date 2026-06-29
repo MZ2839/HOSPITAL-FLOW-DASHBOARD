@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated artefacts (recreate with: python run_pipeline.py)
+hospital.db
+data/*.csv
+
+# Screenshots / scratch
+*.png
+.DS_Store
+.streamlit/
